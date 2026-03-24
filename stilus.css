@@ -1,0 +1,77 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 241, 219);
+}
+
+main{
+    max-width: 1200px;
+    color: rgb(82, 82, 82);
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "as ar ar"
+    "f f f";
+}
+
+header{
+    grid-area: h;
+}
+
+a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    padding: 10px;
+}
+
+a:hover{
+    background-color: rgb(127, 191, 255);
+    color: blue;
+}
+
+aside{
+    grid-area: as;
+}
+
+aside h3{
+    font-style: italic;
+}
+
+article{
+    grid-area: ar;
+}
+
+h1{
+    letter-spacing: 2pt;
+}
+
+.szoveg{
+    text-align: justify;
+}
+
+.tarolo{
+    padding: 10px;
+}
+
+img{
+    border-radius: 50%;
+    padding: 10px;
+    width: 100%;
+}
+
+footer{
+    grid-area: f;
+}
+
+@media screen and (max-width: 800px) { 
+    main{
+        max-width: 100%;
+        grid-template-areas: 
+        "h"
+        "ar"
+        "as"
+        "f";
+    }
+}
